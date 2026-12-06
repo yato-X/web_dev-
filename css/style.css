@@ -1,7 +1,11 @@
     :root {
         --color-beuge: #FBEBDA;
-        --color-lightblue: #9AD3BC;
-        --color-lightgreen: #9DE0AD;
+        --color-halukablue: #9AD3BC;
+        --color-halukagreen: #9DE0AD;
+        --color-fikayellow: #FFF1B5;
+        --color-aqua: #6baced;
+        --color-jungle:	#006241;
+        --color-keinakei:#d4e9e2;
     }
     *{
         margin: 0;
