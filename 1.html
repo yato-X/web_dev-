@@ -31,6 +31,21 @@
             color: #000000;
         }
 
+        .facebook-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: #1877f2;
+            color: #ffffff;
+        }
+        .facebook-link svg {
+            width: 25px;
+            height: 40px;
+            fill: currentColor;
+        }
+
     </style>
 </head>
 <body>
@@ -83,5 +98,32 @@
             <td> 7 </td>
         </tr>
     </table>
+
+      <video src="./videos/trial.mp4" controls width="500" height="300" autoplay muted loop></video>
+
+    <div class="videos">
+        <iframe
+            src="https://www.youtube.com/embed/8WAJrrRLFx8"
+            title="Pokémon the Series: XYZ Episode 37"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+
+        <iframe
+            src="https://www.youtube.com/embed/MoDsQuYst40"
+            title="Everything You Need To Know Before Avengers: Doomsday"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+        </iframe>
+    </div>
+    
+    <a class="facebook-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Facebook">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" aria-hidden="true">
+            <path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06H297V6.26S260.43 0 225.36 0C152.77 0 105.47 44 105.47 123.88v71.46H24.62V288h80.85v224h99.2V288z"/>
+        </svg>
+    </a>
+
 </body>
 </html>
